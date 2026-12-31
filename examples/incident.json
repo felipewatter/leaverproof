@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "case": "demo-17",
+  "cutoff": "2026-12-30T10:00:00Z",
+  "streams": [
+    {
+      "system": "idp",
+      "kind": "account",
+      "through": "2026-12-30T10:30:00Z",
+      "complete": true,
+      "initial": [
+        "r1"
+      ],
+      "lastSeq": 1,
+      "events": [
+        {
+          "seq": 1,
+          "at": "2026-12-30T10:02:00Z",
+          "action": "close",
+          "ref": "r1"
+        }
+      ]
+    },
+    {
+      "system": "portal",
+      "kind": "session",
+      "through": "2026-12-30T10:30:00Z",
+      "complete": true,
+      "initial": [
+        "r2"
+      ],
+      "lastSeq": 1,
+      "events": [
+        {
+          "seq": 1,
+          "at": "2026-12-30T10:18:00Z",
+          "action": "close",
+          "ref": "r2"
+        }
+      ]
+    },
+    {
+      "system": "repo",
+      "kind": "token",
+      "through": "2026-12-30T10:30:00Z",
+      "complete": true,
+      "initial": [
+        "r3"
+      ],
+      "lastSeq": 1,
+      "events": [
+        {
+          "seq": 1,
+          "at": "2026-12-30T10:12:00Z",
+          "action": "close",
+          "ref": "r3"
+        }
+      ]
+    },
+    {
+      "system": "drive",
+      "kind": "entitlement",
+      "through": "2026-12-30T10:30:00Z",
+      "complete": true,
+      "initial": [
+        "r4"
+      ],
+      "lastSeq": 2,
+      "events": [
+        {
+          "seq": 1,
+          "at": "2026-12-30T10:04:00Z",
+          "action": "close",
+          "ref": "r4"
+        },
+        {
+          "seq": 2,
+          "at": "2026-12-30T10:22:00Z",
+          "action": "open",
+          "ref": "r4"
+        }
+      ]
+    }
+  ]
+}

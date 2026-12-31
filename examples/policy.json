@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "case": "demo-17",
+  "cutoff": "2026-12-30T10:00:00Z",
+  "asOf": "2026-12-30T10:30:00Z",
+  "observationSeconds": 1800,
+  "controls": [
+    {"system":"idp","kind":"account","slaSeconds":300},
+    {"system":"portal","kind":"session","slaSeconds":600},
+    {"system":"repo","kind":"token","slaSeconds":300},
+    {"system":"drive","kind":"entitlement","slaSeconds":300}
+  ]
+}

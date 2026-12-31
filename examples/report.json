@@ -1,0 +1,101 @@
+{
+    "asOf": "2026-12-30T10:30:00Z",
+    "codes": [
+        "LP02",
+        "LP03",
+        "LP04"
+    ],
+    "controls": [
+        {
+            "codes": [
+                "LP02",
+                "LP03",
+                "LP04"
+            ],
+            "coverage": "verified",
+            "exposureUs": 720000000,
+            "initiallyOpen": 1,
+            "intervals": [
+                {
+                    "end": "2026-12-30T10:04:00Z",
+                    "start": "2026-12-30T10:00:00Z"
+                },
+                {
+                    "end": "2026-12-30T10:30:00Z",
+                    "start": "2026-12-30T10:22:00Z"
+                }
+            ],
+            "kind": "entitlement",
+            "newGrants": 1,
+            "openAtReview": 1,
+            "overdueUs": 480000000,
+            "system": "drive"
+        },
+        {
+            "codes": [],
+            "coverage": "verified",
+            "exposureUs": 120000000,
+            "initiallyOpen": 1,
+            "intervals": [
+                {
+                    "end": "2026-12-30T10:02:00Z",
+                    "start": "2026-12-30T10:00:00Z"
+                }
+            ],
+            "kind": "account",
+            "newGrants": 0,
+            "openAtReview": 0,
+            "overdueUs": 0,
+            "system": "idp"
+        },
+        {
+            "codes": [
+                "LP03"
+            ],
+            "coverage": "verified",
+            "exposureUs": 1080000000,
+            "initiallyOpen": 1,
+            "intervals": [
+                {
+                    "end": "2026-12-30T10:18:00Z",
+                    "start": "2026-12-30T10:00:00Z"
+                }
+            ],
+            "kind": "session",
+            "newGrants": 0,
+            "openAtReview": 0,
+            "overdueUs": 480000000,
+            "system": "portal"
+        },
+        {
+            "codes": [
+                "LP03"
+            ],
+            "coverage": "verified",
+            "exposureUs": 720000000,
+            "initiallyOpen": 1,
+            "intervals": [
+                {
+                    "end": "2026-12-30T10:12:00Z",
+                    "start": "2026-12-30T10:00:00Z"
+                }
+            ],
+            "kind": "token",
+            "newGrants": 0,
+            "openAtReview": 0,
+            "overdueUs": 420000000,
+            "system": "repo"
+        }
+    ],
+    "cutoff": "2026-12-30T10:00:00Z",
+    "decision": "BLOCK",
+    "schema": 1,
+    "summary": {
+        "exposureUs": 1560000000,
+        "openControls": 1,
+        "overdueUs": 1260000000,
+        "peakControls": 4,
+        "required": 4,
+        "verified": 4
+    }
+}

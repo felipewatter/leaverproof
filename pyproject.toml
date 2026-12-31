@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77,<86"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "leaverproof"
+version = "1.0.0"
+description = "Offline offboarding evidence review for account, session, token and entitlement timelines"
+readme = "README.en.md"
+requires-python = ">=3.11"
+authors = [{name = "Felipe Watter"}]
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+leaverproof = "leaverproof.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/felipewatter/leaverproof"
+Issues = "https://github.com/felipewatter/leaverproof/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
